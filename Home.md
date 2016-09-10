@@ -15,3 +15,9 @@ IMPORTANT CONCEPTS
 * Collections (mutable or immutable)
   |-> by default Scala always picks immutable collections
   |-> all collections classes are found in the package scala.collection
+
+* Future (scala.concurrent) package
+  |-> immutable
+  |-> flatMap, map, filter, foreach, for... used to compose futures in a non-blocking way
+  |-> If the computation of one Future depends on the result of another, you’ll 
+      likely want to resort to flatMap to avoid a deeply nested structure of futures.
