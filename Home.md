@@ -2,8 +2,8 @@ Welcome to the scala-concepts wiki!
 
 Programming Languages History (How Scala showed up)
 ---------------------------------------------------
-C++,
 Lisp,
+C++,
 Erlang,
 Haskell,
 Java,
